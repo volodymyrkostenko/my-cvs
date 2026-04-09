@@ -1,0 +1,81 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+\moderncvstyle{classic} 
+\moderncvcolor{blue}
+
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.75]{geometry}
+
+% Datos personales
+\name{Volodymyr}{Kostenko}
+\title{Desarrollador Backend y Full-stack Senior}
+\address{Kamianets-Podilskyi, Ucrania}{}
+\phone[mobile]{+380~98~966~9615}
+\email{volodymyrpodilskyy@gmail.com}
+\social[linkedin]{volodymyr-kostenko-685a35294}
+
+% Foto (asegúrate de que el archivo del proyecto se llame photo.jpg)
+\photo[70pt][0.4pt]{photo.jpg}
+\nopagenumbers
+
+\begin{document}
+\makecvtitle
+
+\section{Resumen}
+Desarrollador Backend Senior con más de 6 años de experiencia en la arquitectura de sistemas escalables y aplicaciones de alto rendimiento. Especialista en Node.js (NestJS) y PHP (Laravel). Historial comprobado en la optimización de tiempos de respuesta del sistema (por ejemplo, de 40 s a 0,8 s) y en el diseño de arquitecturas de microservicios. Experto en comunicaciones en tiempo real, gRPC e infraestructura cloud.
+
+\section{Habilidades técnicas}
+\cvitem{Lenguajes}{TypeScript, JavaScript, PHP, SQL, Python, Go (Básico)}
+\cvitem{Backend}{Node.js (NestJS, Express, Koa), Laravel, gRPC, WebSockets, Bull (Redis)}
+\cvitem{Frontend}{React, Angular, Next.js 14, GraphQL (Apollo/Strapi)}
+\cvitem{Bases de datos}{PostgreSQL, MongoDB, MySQL, Redis, DynamoDB, TimescaleDB, Memcached}
+\cvitem{Cloud/DevOps}{AWS (EKS, EC2, S3, DynamoDB), Kubernetes, Docker, DigitalOcean, CI/CD}
+
+\section{Experiencia profesional}
+
+% PRIMERA PARTE (Global Partner Soft) - llenará la primera página
+\cventry{2019--2026}{Desarrollador Backend Senior}{Global Partner Soft}{Remoto}{}{
+Impulsó la arquitectura backend, la estabilización de plataformas y el desarrollo de productos de alta carga en plataformas de IA, comercio electrónico, ayuda humanitaria, GIS y educación.
+\begin{itemize}
+    \item \textbf{Ringfence (Media AI):} Diseñó una arquitectura escalable de microservicios en NestJS con gRPC y consistencia distribuida basada en Saga; creó pipelines asíncronos de medios con Midjourney y Leonardo sobre AWS EKS para gestionar solicitudes paralelas sin pérdida de datos.
+    \item \textbf{Nosorog (E-commerce):} Realizó una auditoría técnica y estabilización de la plataforma, reduciendo los tiempos de carga de 40 segundos a 800 ms; reemplazó el procesamiento por fuerza bruta y añadió caché de consultas con Redis para eliminar una carga de CPU del 100\%.
+    \item \textbf{BRPSpot (Energy Market Map):} Construyó una plataforma de analítica geoinformacional con TimescaleDB, almacenamiento híbrido PostgreSQL/MongoDB y caché con Redis; creó una herramienta personalizada de pruebas de carga en Go y un sistema de seguimiento de visitas únicas para una monitorización precisa en alta carga.
+    \item \textbf{Swiss Humanitarian Project:} Implementó un sistema modular de cola electrónica para ayuda humanitaria con reglas de priorización multinivel y optimizó el procesamiento con PostgreSQL/Redis para acceso simultáneo.
+\end{itemize}}
+
+% SEGUNDA PARTE (Global Partner Soft) - pasará automáticamente a la segunda página
+\cventry{}{}{}{}{}{
+\begin{itemize}
+    \item \textbf{RefugeeMinistries Hub:} Diseñó un hub humanitario multi-tenant con estricto aislamiento de datos, diagnósticos basados en MongoDB, notificaciones en tiempo real mediante WebSocket y localización backend para voluntarios y refugiados.
+    \item \textbf{Kubbaba:} Construyó desde cero el backend para pedidos de comida con almacenamiento híbrido PostgreSQL/MongoDB, lógica dinámica de precios y entregas, y clustering en Node.js/Redis validado mediante pruebas de estrés en AWS EC2.
+    \item \textbf{Electromassive:} Corrigió un cuello de botella N+1 en GraphQL, implementó checkout con integraciones de pago y entrega, resolvió problemas de memoria en la caché de imágenes de Next.js 14 y rediseñó la generación del sitemap mediante Railway y PostgreSQL.
+    \item \textbf{Inzite:} Agendamiento.
+    \item \textbf{FoF (Flight Training Platform):} Participó en la migración de un monolito en PHP a Node.js, entregó funcionalidades para formación y seguimiento de certificaciones de pilotos, y apoyó el rediseño de PostgreSQL con paneles en React.
+    \item \textbf{Richa:} Desarrolló seguimiento de lectura de correos mediante píxeles y webhooks, automatizó cambios de estado en funnels de marketing y escaló envíos masivos con colas Bull/Redis dentro de los límites del proveedor.
+\end{itemize}}
+
+% BLOQUE GIRAFFE SOFTWARE
+\cventry{2022--2026}{Desarrollador Backend / Full-stack Senior}{Giraffe Software}{Remoto}{}{
+Se enfocó en la estabilización de producción, recuperación de sistemas legacy y modernización backend en plataformas de gaming, infraestructura y construcción.
+\begin{itemize}
+    \item \textbf{Ballman (Tennis NFT Game):} Auditó y corrigió fugas de memoria en Node.js, añadió manejo del estado del juego respaldado por Memcached y DynamoDB, e introdujo colas con Exponential Backoff para límites de tasa en blockchain y APIs de terceros.
+    \item \textbf{RailsPro:} Hizo ingeniería inversa de componentes no documentados de mantenimiento ferroviario, dio soporte a operaciones con Kubernetes y Docker, corrigió el manejo de zonas horarias US/EU y optimizó el uso de S3 y MySQL.
+    \item \textbf{JHC (Construction Management System):} Estabilizó una release crítica, implementó almacenamiento seguro de documentos con S3 Presigned URL, optimizó relaciones en PostgreSQL y automatizó flujos de liquidación y aprobación con módulos tipados en NestJS.
+\end{itemize}}
+
+\section{Educación}
+\cventry{2011--2017}{Máster en Física e Informática}{Kamianets-Podilskyi National University}{Ucrania}{}{}
+
+\section{Idiomas}
+\cvitemwithcomment{Inglés}{C1}{Competencia profesional avanzada}
+\cvitemwithcomment{Español}{B2}{Nivel intermedio alto}
+\cvitemwithcomment{Portugués}{A2}{Nivel básico}
+\cvitemwithcomment{Ucraniano}{Nativo}{Lengua materna}
+
+\section{Intereses}
+\cvlistitem{Resolver acertijos de lógica compleja, enigmas y problemas de reconocimiento de patrones.}
+\cvlistitem{Fútbol y deportes activos.}
+\cvlistitem{Senderismo y exploración de la naturaleza.}
+\cvlistitem{Aprender nuevos idiomas y explorar diferentes culturas.}
+
+\end{document}
