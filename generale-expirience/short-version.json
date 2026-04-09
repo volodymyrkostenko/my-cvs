@@ -1,0 +1,187 @@
+{
+  "professional_experience": [
+    {
+      "company": "Ringfence",
+      "role": "Senior Full-Stack Developer",
+      "stack": ["NestJS", "gRPC", "AWS (EKS)", "OpenAI", "Midjourney"],
+      "key_results": [
+        "Built a scalable microservices architecture using the Saga pattern for distributed consistency.",
+        "Developed an asynchronous AI media generation pipeline that prevents thread blocking during heavy processing."
+      ]
+    },
+    {
+      "company": "Nosorog",
+      "role": "Senior Backend Developer",
+      "stack": ["PHP (PrestaShop)", "MySQL", "Redis"],
+      "key_results": [
+        "Reduced page load times from 40 seconds to 800ms.",
+        "Resolved 100% CPU load issues by refactoring brute-force algorithms and implementing Redis-based SQL query caching."
+      ]
+    },
+    {
+      "company": "Kubbaba",
+      "role": "Senior Backend Developer",
+      "stack": ["NestJS", "PostgreSQL", "MongoDB", "Docker", "AWS"],
+      "key_results": [
+        "Designed a hybrid DB (PostgreSQL for transactions, MongoDB for metadata).",
+        "Stabilized the platform for 10,000+ connections through Node.js/Redis clustering and rigorous stress testing."
+      ]
+    },
+    {
+      "company": "Swiss Humanitarian Project",
+      "role": "Senior Backend Developer",
+      "stack": ["NestJS", "PostgreSQL", "Redis"],
+      "key_results": [
+        "Digitized complex offline humanitarian aid processes into an automated electronic queue with multi-layered prioritization logic."
+      ]
+    },
+    {
+      "company": "RailsPro",
+      "role": "Senior Backend Developer",
+      "stack": ["React", "NestJS", "MySQL", "S3", "Kubernetes"],
+      "key_results": [
+        "Performed reverse engineering on undocumented legacy code.",
+        "Resolved a critical timezone synchronization bug affecting date displays across the US and Europe."
+      ]
+    },
+    {
+      "company": "Euroboats",
+      "role": "Senior Backend Developer",
+      "stack": ["KoaJS", "Redis", "MySQL"],
+      "key_results": [
+        "Built a high-speed yacht rental booking API.",
+        "Optimized boat availability searches using Redis caching."
+      ]
+    },
+    {
+      "company": "Planet of Washes",
+      "role": "Backend Developer",
+      "stack": ["PHP", "PrestaShop", "MySQL"],
+      "key_results": [
+        "Expanded e-commerce navigation by implementing custom product filtering systems."
+      ]
+    },
+    {
+      "company": "Studyua",
+      "role": "Senior Backend Developer",
+      "stack": ["NestJS", "TypeScript", "MongoDB"],
+      "key_results": [
+        "Developed a document lifecycle management system and optimized large-scale data exports to CSV/Excel."
+      ]
+    },
+    {
+      "company": "StudyUA (E-learning)",
+      "role": "Senior Backend Developer",
+      "stack": ["PHP (Laravel)", "MySQL", "Firebase"],
+      "key_results": [
+        "Integrated Firebase for real-time chat synchronization and architected a high-speed API for user profiles and educational content."
+      ]
+    },
+    {
+      "company": "RefugeeMinistries Hub",
+      "role": "Senior Backend Developer",
+      "stack": ["NestJS", "MongoDB", "WebSockets (Socket.io)"],
+      "key_results": [
+        "Architected a multi-tenant platform with data isolation for international organizations.",
+        "Implemented real-time crisis notifications via WebSockets."
+      ]
+    },
+    {
+      "company": "BRPSpot (Energy Market Map)",
+      "role": "Senior Backend Developer",
+      "stack": ["TimescaleDB", "Go", "Redis", "Docker"],
+      "key_results": [
+        "Designed a high-load GIS analytics system using TimescaleDB for time-series data.",
+        "Developed a custom Go tool for load testing (spam tests) to identify bottlenecks."
+      ]
+    },
+    {
+      "company": "Ballman (Tennis NFT Game)",
+      "role": "Senior Backend Developer",
+      "stack": ["TypeScript", "DynamoDB", "Memcached"],
+      "key_results": [
+        "Diagnosed and fixed critical Node.js memory leaks.",
+        "Implemented an Exponential Backoff strategy to manage blockchain provider rate limits."
+      ]
+    },
+    {
+      "company": "Alergi Free",
+      "role": "Backend Developer",
+      "stack": ["NestJS", "PostgreSQL", "Geolocation API"],
+      "key_results": [
+        "Implemented real-time radius searches using the Haversine formula in pure SQL.",
+        "Developed a multi-component allergen filtering engine for dish ingredients."
+      ]
+    },
+    {
+      "company": "FoF (Flight Training Platform)",
+      "role": "Backend Developer",
+      "stack": ["Node.js", "Express", "React", "PostgreSQL"],
+      "key_results": [
+        "Led a complete migration from PHP to Node.js.",
+        "Built pilot progress dashboards and automated certification status tracking."
+      ]
+    },
+    {
+      "company": "Mehanna",
+      "role": "Backend Developer",
+      "stack": ["NestJS", "MySQL", "React"],
+      "key_results": [
+        "Resolved a 'phantom' data loss issue caused by React constant key discrepancies.",
+        "Stabilized a legacy Vanilla JS environment with new validation mechanisms."
+      ]
+    },
+    {
+      "company": "Richa",
+      "role": "Backend Developer",
+      "stack": ["NestJS", "MySQL", "Bull (Redis)"],
+      "key_results": [
+        "Built an email tracking engine using invisible pixels.",
+        "Managed high-volume mass mailings via Bull queues to ensure delivery within provider limits."
+      ]
+    },
+    {
+      "company": "Yourfreedomproject",
+      "role": "Full-Stack Developer",
+      "stack": ["PHP (Yii2)", "Next.js", "JWT"],
+      "key_results": [
+        "Fixed an authentication failure by developing a workaround to pass tokens via headers instead of cookies."
+      ]
+    },
+    {
+      "company": "Inzite",
+      "role": "Full-stack Developer",
+      "stack": ["Express", "Angular", "Google/Microsoft Calendar APIs"],
+      "key_results": [
+        "Built a universal synchronization engine for automated consultation booking with complex recurring event logic."
+      ]
+    },
+    {
+      "company": "JHC (Construction Management)",
+      "role": "Backend Developer",
+      "stack": ["NestJS", "PostgreSQL", "AWS S3"],
+      "key_results": [
+        "Implemented secure document storage using S3 Presigned URLs.",
+        "Automated financial mutual settlements and document approval workflows."
+      ]
+    },
+    {
+      "company": "Whipple",
+      "role": "Backend Developer",
+      "stack": ["NestJS", "gRPC", "n8n"],
+      "key_results": [
+        "Re-engineered internal communications by replacing HTTP with gRPC binary serialization.",
+        "Integrated n8n to automate designer asset processing."
+      ]
+    },
+    {
+      "company": "Electromassive",
+      "role": "Full-stack Developer",
+      "stack": ["Next.js 14", "Strapi (GraphQL)", "Railway"],
+      "key_results": [
+        "Fixed the GraphQL N+1 problem, reducing 300+ queries to a single batch.",
+        "Optimized server stability by resolving Next.js 14 image cache memory leaks."
+      ]
+    }
+  ]
+}

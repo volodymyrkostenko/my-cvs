@@ -1,0 +1,292 @@
+{
+  "projects": [
+    {
+      "header": "Ringfence | Senior Full-Stack Developer",
+      "body": {
+        "stack": "Node.js, NestJS, TypeScript, gRPC, PostgreSQL, Redis, Kubernetes (EKS), AWS, OpenAI API, Midjourney.",
+        "description_and_responsibilities": [
+          "Architecture Development: Design and implementation of a scalable microservices architecture based on NestJS and TypeScript. Implemented gRPC to ensure high performance and low latency in service interactions.",
+          "Generative AI: Developed complex pipelines for generating media content using Midjourney and Leonardo. Organized asynchronous processing of heavy requests via webhooks, which prevented thread blocking and ensured system stability under load.",
+          "Distributed Data Management: Implementation of the Saga pattern to ensure data integrity and consistency in distributed transactions between microservices.",
+          "Infrastructure & DevOps: Deployed and configured infrastructure on AWS (EKS) from scratch. Containerized applications (Docker) and set up orchestration in Kubernetes for automatic scaling."
+        ],
+        "key_results": [
+          "Built a stable development and deployment environment (CI/CD) from scratch, enabling the team to iterate on the product quickly.",
+          "Implemented an asynchronous image generation system capable of handling a large number of parallel requests without data loss."
+        ]
+      }
+    },
+    {
+      "header": "Nosorog | Senior Backend Developer",
+      "body": {
+        "stack": "PHP, PrestaShop, MySQL, Redis",
+        "description_and_responsibilities": [
+          "Crisis optimization and stabilization: In the first month of work, I conducted a technical audit and radical optimization of the platform. I reduced page load times from 40 seconds to 800 ms by eliminating critical bottlenecks in algorithms and database operations.",
+          "Algorithm refactoring: Replaced resource-intensive “brute-force” methods for processing large data arrays with more efficient algorithms, which completely resolved the issue of 100% CPU load.",
+          "Caching implementation: Developed and integrated a Redis-based caching strategy for heavy SQL queries, enabling the system to operate stably with large data volumes.",
+          "Development and Launch of New Features (Feature Delivery): After stabilizing the platform, I actively developed new functionality for the online store, handling the full cycle—from logic design to deployment.",
+          "Support and Scaling: Throughout the entire project, I was responsible for technical support, implementing new business requirements and maintaining high system performance."
+        ],
+        "key_results": [
+          "Transitioned the project from a state of critical instability to a mode of predictable development and scaling.",
+          "Ensured instant response times for the large store’s interface, which directly improved the user experience."
+        ]
+      }
+    },
+    {
+      "header": "Kubbaba | Senior Backend Developer",
+      "body": {
+        "stack": "TypeScript, NestJS, Node.js, PostgreSQL, MongoDB, Redis, Docker, Digital Ocean, AWS EC2",
+        "description_and_responsibilities": [
+          "Marketplace architecture development: Designed and implemented the server-side of the food ordering platform from scratch. Built a hybrid database structure (PostgreSQL for transactions and MongoDB for flexible metadata), ensuring a balance between integrity and speed.",
+          "Complex business logic: Developed the core of the system: dynamic pricing, delivery logistics, and intelligent management of chef availability schedules.",
+          "Scaling (High Availability): Prepared the system for sudden traffic spikes, ensuring stable performance under loads ranging from 2,000 to 5,000+ concurrent active users. Utilized Node.js and Redis clustering to optimize data access.",
+          "Stress Testing and QA: Organized load testing using temporary AWS EC2 instances to simulate real-world conditions of high network activity. This allowed us to identify the system’s critical limits and ensure stability with 10,000+ connections."
+        ],
+        "key_results": [
+          "Successfully guided the project through the high-load launch phase with zero downtime.",
+          "Optimized infrastructure costs by using Digital Ocean for primary hosting and AWS for short-term high-load tests."
+        ]
+      }
+    },
+    {
+      "header": "Swiss Humanitarian Project | Senior Backend Developer",
+      "body": {
+        "stack": "Node.js, NestJS, PostgreSQL, Redis",
+        "description_and_responsibilities": [
+          "Development of an electronic queue management system: Implemented the backend to automate the distribution of humanitarian aid. The main challenge was developing non-standard, multi-layered logic for prioritizing requests.",
+          "Managing complex business logic: Designed the system to correctly handle a large number of specific conditions and rules that arose during the organization’s operations.",
+          "Architectural stability: Thanks to NestJS’s modular approach, I ensured code cleanliness even as new “sophisticated” features and conditions were constantly added, allowing the system to remain manageable.",
+          "Database optimization: Configured the PostgreSQL schema and integrated Redis for fast queue processing to avoid delays during simultaneous access by many users."
+        ],
+        "key_results": [
+          "Successfully transformed the organization’s complex offline processes into an automated digital queue.",
+          "Built a flexible system where new request processing rules can be implemented quickly without requiring a complete rewrite of the existing code."
+        ]
+      }
+    },
+    {
+      "header": "RailsPro | Senior Backend Developer",
+      "body": {
+        "stack": "React, NestJS, MySQL, S3, Kubernetes, Docker",
+        "description_and_responsibilities": [
+          "Stabilization and Tech Debt: Worked on a railway maintenance system in the absence of documentation. Performed reverse engineering of critical system components to restore stable operation.",
+          "Infrastructure & DevOps Support: Despite the presence of a separate DevOps team, I actively participated in configuring and maintaining the infrastructure. I worked with Kubernetes and Docker, ensuring the correct deployment and scaling of services.",
+          "In-depth debugging: Identified and fixed a complex bug related to time zone differences between the US and Europe, which affected date display in the frontend state management.",
+          "Storage and Database Optimization: Configured efficient use of AWS S3 for storing technical documentation and optimized MySQL (indexing, query analysis)."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Euroboats | Senior Backend Developer",
+      "body": {
+        "stack": "JavaScript, Node.js, KoaJS, Redis, MySQL",
+        "description_and_responsibilities": [
+          "Booking service development: Implemented backend logic for a yacht rental platform.",
+          "Caching and Performance: Used Redis to optimize access to boat availability data and manage user sessions, which sped up the search and booking process.",
+          "API Development: Built a robust API based on KoaJS, ensuring fast transaction processing and interaction with the MySQL database."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Planet of Washes | Backend Developer",
+      "body": {
+        "stack": "PHP, PrestaShop, MySQL",
+        "description_and_responsibilities": [
+          "Technical Support: Managed the online store, promptly fixed bugs, and improved system stability.",
+          "Functionality expansion: Developed and implemented additional filters for product search, which improved navigation and UX for store customers."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Studyua | Senior Backend Developer",
+      "body": {
+        "stack": "Node.js, NestJS, TypeScript, MongoDB",
+        "description_and_responsibilities": [
+          "Document management system: Developed functionality for creating and managing documents, automating the entire lifecycle (flow) of their processing.",
+          "Data export optimization: Implemented a system for exporting large datasets to CSV and Excel formats. The main challenge was ensuring stable performance when working with large files."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "StudyUA (E-learning Platform) | Senior Backend Developer",
+      "body": {
+        "stack": "PHP, Laravel, MySQL, Firebase",
+        "description_and_responsibilities": [
+          "Real-time Messaging: Developed and implemented a messaging system between users, integrating Firebase to ensure instant delivery and real-time chat synchronization.",
+          "Core Functionality: Implemented key modules for the new version of the platform: the authorization system, user profiles, and the logic for interacting with educational content.",
+          "API Architecture: Built a clean and well-documented API for the frontend, designed for high response speed and easy maintenance."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "RefugeeMinistries Hub | Senior Backend Developer",
+      "body": {
+        "stack": "Node.js, NestJS, PostgreSQL (or MySQL), MongoDB, Redis, WebSockets (Socket.io)",
+        "description_and_responsibilities": [
+          "Project Description: A large-scale hub platform for coordinating international volunteer organizations. The system provides a unified digital space for resource management, processing aid requests, and instant communication between humanitarian missions.",
+          "Multi-tenant platform architecture: Designed a system that allows independent organizations to operate within a single platform with complete isolation of their data, users, and internal settings.",
+          "Custom diagnostics and monitoring system (MongoDB): Implemented a service for collecting technical metrics and logging project errors. Used MongoDB to monitor system status and user behavior in real time.",
+          "Data Analysis and Debugging: I actively used MongoDB Compass to visualize logs and analyze complex errors. This allowed me to quickly identify anomalies in service performance and optimize \"bottlenecks\" in the aid distribution logic.",
+          "Real-time Communication: Developed a real-time notification mechanism based on WebSockets. This provided volunteers with up-to-date information about new aid requests in real time, which is critically important during a humanitarian crisis.",
+          "Kernel-level localization: Implemented a flexible multilingual system (i18n) on the backend, allowing the platform to automatically adapt content to the user’s locale (whether a volunteer or a refugee)."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "BRPSpot (Energy Market Map) | Senior Backend Developer",
+      "body": {
+        "stack": "Node.js, NestJS, PostgreSQL (TimescaleDB/Partitioning), MongoDB, Redis, Docker, Go (for testing)",
+        "description_and_responsibilities": [
+          "Project description: An interactive geoinformation platform for monitoring the electricity market. The project allows users to track the status of energy facilities on a map, while administrators can manage data and analyze user activity.",
+          "High-load statistics collection system: Designed and implemented an architecture to log every visit and interaction with objects. Used a specialized PostgreSQL extension for working with time series, which allowed for instant retrieval of aggregated data for any time intervals.",
+          "Load Testing: Developed a custom tool in Go to simulate an intense data flow (\"spam tests\"). This allowed us to test the system’s throughput, identify bottlenecks in request processing, and ensure the backend could handle real-world peak loads.",
+          "Identification and Analytics: Implemented logic for tracking unique visits (by IP and other metadata), ensuring the accuracy of analytical reports without data duplication.",
+          "Hybrid storage: Organized the storage of structured object data in PostgreSQL, while MongoDB was used for detailed event logging and technical monitoring.",
+          "GIS API Optimization: Implemented efficient transmission of object lists to the frontend using Redis caching, ensuring fast map response even with a large number of points."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Ballman (Tennis NFT Game) | Senior Backend Developer",
+      "body": {
+        "stack": "TypeScript, NestJS, DynamoDB (AWS), Memcached, Node.js",
+        "description_and_responsibilities": [
+          "Memory leak diagnosis and resolution: Conducted a thorough code audit and profiling of the Node.js application to identify a critical memory leak. This stabilized server performance and ensured uninterrupted game operation under high load.",
+          "High-Performance Caching (Memcached): Implemented Memcached to store game sessions and character states. This choice of tool helped optimize the client’s cloud infrastructure budget while maintaining high data access speeds.",
+          "Working with NoSQL (DynamoDB): Implemented the logic for storing character profiles and match histories. Ensured database stability under a large number of concurrent write operations.",
+          "Overcoming Rate Limits: Developed a mechanism for interacting with blockchain providers and third-party APIs. To bypass strict limits on the number of requests, implemented a queuing system and an Exponential Backoff strategy, ensuring transaction success.",
+          "Support & Debugging: Fixed bugs in the match processing and experience point calculation architecture, ensuring correct synchronization of players’ game progress."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Alergi Free | Backend Developer",
+      "body": {
+        "stack": "Node.js, NestJS, PostgreSQL, Geolocation API",
+        "description_and_responsibilities": [
+          "Geolocation Logic and Search: Implemented a real-time venue search system based on user coordinates. Used mathematical distance calculations (Haversine formula) directly in SQL queries to PostgreSQL, which allowed for efficient filtering of hundreds of points by radius (e.g., “within 5 km”) without relying on heavy external libraries.",
+          "Secure filtering architecture: Developed the logic for multi-component menu filtering. Designed a database structure where each dish ingredient was checked for allergens. This ensured high search accuracy, allowing users to exclude product groups (e.g., lactose or gluten) with a single click.",
+          "Query Optimization: Configured indexing for location and category fields in the database, enabling the system to consistently return results even when multiple complex filters were combined simultaneously.",
+          "Map integration: Implemented integration with mapping service APIs to verify business addresses and obtain precise coordinates, which became the foundation for the entire local search logic."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "FoF (Flight Training Platform) | Backend Developer",
+      "body": {
+        "stack": "Node.js, Express, React, PostgreSQL (Migration from PHP)",
+        "description_and_responsibilities": [
+          "Migration and refactoring: Participated in the complete migration of the platform’s business logic from PHP to Node.js. This allowed us to transform the outdated monolith into a more flexible architecture, improve request processing speed, and ensure better code maintainability in the future.",
+          "Training Tracking System: Developed modules to monitor pilot progress, including tracking training hours, completion of theoretical courses, and practical sessions. Implemented logic for automatically updating certification statuses upon completion of training stages.",
+          "Database Design: As part of the migration, participated in restructuring the PostgreSQL database, ensuring data integrity during the transfer from the old system and optimizing relationships between courses, lessons, and test results.",
+          "Management Interfaces: Implemented an API to interact with the React frontend, enabling instructors and students to track progress in real time via interactive dashboards."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Mehanna | Backend Developer",
+      "body": {
+        "stack": "JavaScript, NestJS, MySQL, React, AWS (EC2)",
+        "description_and_responsibilities": [
+          "Crisis stabilization and technical audit: I was brought in during a phase of accumulated technical debt to urgently fix bugs that were blocking user operations. I conducted an in-depth analysis of the NestJS codebase and identified critical vulnerabilities in the data architecture.",
+          "System Failure Diagnosis: Resolved the issue of “phantom” data loss caused by discrepancies in constant keys between the backend and frontend (React). This restored accurate data display and eliminated false customer complaints regarding the integrity of the MySQL database.",
+          "Optimization and refactoring: Refactored the most critical data processing nodes, replacing unpredictable structures with more stable validation mechanisms. This ensured the project’s operability in a non-typed environment (Vanilla JS).",
+          "Knowledge Transfer: Successfully resolved critical stability issues, preparing the project for further support by the team, after which I was reassigned to other priority tasks thanks to my ability to quickly understand legacy code."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Richa | Backend Developer",
+      "body": {
+        "stack": "Node.js, NestJS, MySQL, Email Tracking Engines, Bull (Redis)",
+        "description_and_responsibilities": [
+          "Email Tracking System Development: Implemented a mechanism for tracking email read statuses in real time using invisible tracking pixels. Configured callback handling (webhooks) to record when users open emails.",
+          "Lead and Funnel Management: Designed the database architecture for contact segmentation and storage. Implemented logic for automatically updating statuses in the marketing funnel based on customer actions, which automated the process of moving leads through the system.",
+          "Optimization of mailings via queues: Implemented Bull (based on Redis) to manage queues for mass mailings. This ensured the stable sending of large volumes of messages without overloading the server and allowed for controlling the mailing speed to comply with email service limits.",
+          "Technical research and analytics design: Conducted research on architectural solutions for future report generation (Open Rate, CTR), laying the foundation in the database structure for the subsequent collection and processing of statistical metrics."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Yourfreedomproject | Full-Stack Developer",
+      "body": {
+        "stack": "PHP (Yii2), MySQL, Next.js, JWT, Auth Integration",
+        "description_and_responsibilities": [
+          "Adaptation of authorization mechanisms: Took over a project with a non-functional authentication module. Debugged the system and identified a critical mismatch between the token storage method (client-side cookies) and the requirements of server-side rendering (SSR) in Next.js.",
+          "Implementation of a workaround: Instead of risking a complete rewrite of the legacy architecture, which could have led to numerous regressions, I developed and implemented a mechanism for passing tokens via request headers. This allowed the Next.js frontend to integrate with the Yii2 backend and launch the authorization process without destabilizing the entire site.",
+          "Pragmatic Tech Debt Resolution: I untangled the complex logic of nested conditions (\"if-else hell\") left by the previous developer. I isolated and fixed only the sections of code that were directly blocking the login process, delivering results in the shortest possible time without inflating the project budget.",
+          "Crisis support: Successfully brought the task to a working state, ensuring the client could continue testing and using the platform despite the technical chaos in the codebase."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Inzite | Full-stack Developer",
+      "body": {
+        "stack": "TypeScript, Express, PostgreSQL, Angular, Google & Microsoft Calendar API",
+        "description_and_responsibilities": [
+          "Universal calendar integration: Developed and implemented a synchronization system with Google Calendar and Microsoft Outlook, allowing users to automate the process of booking consultations and avoid schedule conflicts.",
+          "Implementation of recurring event logic: Integrated specialized libraries to handle complex date recurrence rules. This allowed experts to flexibly configure their schedules (e.g., weekly or monthly consultations), ensuring accurate calculation of available slots.",
+          "Real-time data synchronization: Set up mechanisms for interacting with calendar APIs, ensuring the schedule on the platform remained up-to-date despite changes in the user’s external services.",
+          "Full-stack development on Angular: Developed the frontend of the platform, including interfaces for managing the schedule and viewing consultant availability, ensuring a user-friendly experience for end users."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "JHC (Construction Management System) | Backend Developer",
+      "body": {
+        "stack": "TypeScript, NestJS, PostgreSQL, AWS S3 / Object Storage",
+        "description_and_responsibilities": [
+          "Crisis management and stabilization: Acted as a “firefighter,” joining the project during a critical phase of development. Conducted an audit on a tight schedule, corrected architectural errors made by the previous team, and ensured the successful release of the platform.",
+          "Cloud Storage Integration (S3): Implemented a system for the secure storage of construction documentation based on the S3 protocol. Configured secure file handling (documents, invoices) and a mechanism for generating Presigned URLs to provide secure temporary access to private financial data.",
+          "Relational Database Design (PostgreSQL): Optimized the database schema to correctly handle complex hierarchical relationships between projects, construction phases, and external contractors. Ensured data integrity during complex transactions.",
+          "Financial Process Automation: Developed logic for managing mutual settlements, including payment status tracking and role-based access control (RBAC). This enabled the automation of the document approval workflow between internal managers and external partners.",
+          "Strongly Typed (TypeScript): Leveraged the benefits of TypeScript to build a strongly typed architecture on NestJS, which significantly improved the reliability of financial modules and simplified future system maintenance."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Whipple | Backend Developer",
+      "body": {
+        "stack": "TypeScript, NestJS, PostgreSQL, gRPC, n8n",
+        "description_and_responsibilities": [
+          "Reengineering of internal communications (gRPC): Conducted an architectural audit and replaced standard HTTP communication between microservices with gRPC. This enabled the implementation of strict contract-based typing using .proto files and significantly increased data transfer speeds through binary serialization.",
+          "Development of a microservice backend on NestJS: Designed and implemented a modular architecture for a platform for designers. Used TypeScript to ensure high code reliability and easy service scaling.",
+          "Workflow automation via n8n: Integrated the n8n platform to create flexible workflows. This allowed for the automation of designers’ routine tasks (notifications, asset processing, project status synchronization) without the need to make changes to the main backend code each time.",
+          "Relational Database Design (PostgreSQL): Created an optimal database structure for storing complex project data and task hierarchies, ensuring fast query execution and data integrity.",
+          "Implementation of best practices: Ensured the cleanliness and maintainability of the codebase through the use of Dependency Injection, NestJS modularity, and strict typing, which was critical for a project where internal service communication mechanisms had become more complex."
+        ],
+        "key_results": []
+      }
+    },
+    {
+      "header": "Electromassive | Full-stack Developer",
+      "body": {
+        "stack": "TypeScript, Next.js 14, Strapi CMS (GraphQL), PostgreSQL, Railway, Stripe/Nova Poshta API",
+        "description_and_responsibilities": [
+          "Optimization of GraphQL queries (N+1 Problem): Identified and fixed a critical performance issue where a single query to retrieve 40 products generated over 200–300 additional database queries due to nested structures. Optimized resolvers and query structure, allowing all data to be retrieved in a single batch and accelerating page loading by several times.",
+          "E-commerce Module Development: Fully implemented the order checkout functionality, integrating payment gateways and delivery services. Configured complex pricing logic and real-time status tracking.",
+          "Memory leak resolution (Next.js Image Cache): Diagnosed and fixed a RAM overflow issue caused by an image caching bug in Next.js 14. Configured custom cache clearing, which stopped regular server crashes during moderate traffic.",
+          "Sitemap Generation Reengineering: Implemented a serverless function (Railway) to generate the sitemap directly from PostgreSQL, bypassing the CMS API. This allowed for the instantaneous processing of thousands of entries without loading the main instance.",
+          "Elimination of \"Self-DDoS\" scenarios: Conducted an audit of the request architecture (Removed Pages, Cron jobs), eliminating avalanche-like internal requests, which stabilized the system’s performance under load."
+        ],
+        "key_results": []
+      }
+    }
+  ]
+}

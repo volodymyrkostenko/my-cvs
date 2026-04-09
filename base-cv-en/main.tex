@@ -1,0 +1,84 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+\moderncvstyle{classic} 
+\moderncvcolor{blue}
+
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.75]{geometry}
+
+% Особисті дані
+\name{Volodymyr}{Kostenko}
+\title{Senior Backend \& Full-stack Developer}
+\address{Kamianets-Podilskyi, Ukraine}{}
+\phone[mobile]{+380~98~966~9615}
+\email{volodymyrpodilskyy@gmail.com}
+\social[linkedin]{volodymyr-kostenko-685a35294}
+
+% Фото (переконайтеся, що файл у проекті називається photo.jpg)
+\photo[70pt][0.4pt]{photo.jpg}
+\nopagenumbers
+
+\begin{document}
+\makecvtitle
+
+\section{Summary}
+Senior Backend Developer with over 6 years of expertise in architecting scalable systems and high-performance applications. Specialist in Node.js (NestJS) and PHP (Laravel). Proven track record of optimizing system response times (e.g., from 40s to 0.8s) and designing microservices architectures. Expert in real-time communications, gRPC, and cloud infrastructure.
+
+\section{Technical Skills}
+\cvitem{Languages}{TypeScript, JavaScript, PHP, SQL, Python, Go (Basics)}
+\cvitem{Backend}{Node.js (NestJS, Express, Koa), Laravel, gRPC, WebSockets, Bull (Redis)}
+\cvitem{Frontend}{React, Angular, Next.js 14, GraphQL (Apollo/Strapi)}
+\cvitem{Databases}{PostgreSQL, MongoDB, MySQL, Redis, DynamoDB, TimescaleDB, Memcached}
+\cvitem{Cloud/DevOps}{AWS (EKS, EC2, S3, DynamoDB), Kubernetes, Docker, DigitalOcean, CI/CD}
+
+\section{Professional Experience}
+
+% ПЕРША ЧАСТИНА (Global Partner Soft) - заповнить першу сторінку
+\cventry{2019--2026}{Senior Backend Developer}{Global Partner Soft}{Remote}{}{
+Delivered backend architecture, platform stabilization, and high-load product development across AI, e-commerce, humanitarian, GIS, and education platforms.
+\begin{itemize}
+    \item \textbf{Ringfence (Media AI):} Designed a scalable NestJS microservices architecture with gRPC and Saga-based distributed consistency; built asynchronous Midjourney and Leonardo media pipelines on AWS EKS to handle parallel requests without data loss.
+    \item \textbf{Nosorog (E-commerce):} Conducted a technical audit and platform stabilization, cutting load times from 40 seconds to 800ms; replaced brute-force processing and added Redis query caching to eliminate 100\% CPU load.
+    \item \textbf{BRPSpot (Energy Market Map):} Built a geoinformation analytics platform with TimescaleDB, hybrid PostgreSQL/MongoDB storage, and Redis caching; created a custom Go load-testing tool and unique-visit tracking for accurate high-load monitoring.
+    \item \textbf{Swiss Humanitarian Project:} Implemented a modular electronic queue system for humanitarian aid with multi-layered prioritization rules and optimized PostgreSQL/Redis processing for simultaneous access.
+    \item \textbf{RefugeeMinistries Hub:} Designed a multi-tenant humanitarian hub with strict data isolation, MongoDB-based diagnostics, real-time WebSocket notifications, and backend localization for volunteers and refugees.
+    \item \textbf{Kubbaba:} Built a food-ordering backend from scratch with hybrid PostgreSQL/MongoDB storage, dynamic pricing and delivery logic, and Node.js/Redis clustering validated through AWS EC2 stress testing.
+\end{itemize}}
+
+% ДРУГА ЧАСТИНА (Global Partner Soft) - автоматично перейде на другу сторінку
+\cventry{}{}{}{}{}{
+\begin{itemize}
+    \item \textbf{Whipple:} Replaced HTTP with gRPC contract-based microservice communication, designed a modular NestJS/PostgreSQL backend, and integrated n8n workflows for designer notifications and asset processing.
+    \item \textbf{Electromassive:} Fixed a GraphQL N+1 bottleneck, implemented checkout with payment and delivery integrations, resolved Next.js 14 image-cache memory issues, and reengineered sitemap generation via Railway and PostgreSQL.
+    \item \textbf{Inzite:} Developed Google Calendar and Outlook synchronization, recurring-event scheduling logic, and Angular-based schedule management for automated consultation booking.
+    \item \textbf{Studyua (Doc Management):} Automated document lifecycle workflows and optimized large CSV and Excel exports for stable performance with large files.
+    \item \textbf{FoF (Flight Training Platform):} Participated in migration from a PHP monolith to Node.js, delivered pilot training and certification tracking, and supported PostgreSQL redesign with React dashboards.
+    \item \textbf{Richa:} Built email-read tracking with pixels and webhooks, automated marketing funnel status changes, and scaled mass mailings through Bull/Redis queues within provider limits.
+    \item \textbf{Euroboats:} Implemented the KoaJS backend for yacht booking, using Redis to accelerate availability and session handling for faster booking flows.
+\end{itemize}}
+
+% БЛОК GIRAFFE SOFTWARE
+\cventry{2022--2026}{Senior Backend / Full-stack Developer}{Giraffe Software}{Remote}{}{
+Focused on production stabilization, legacy recovery, and backend modernization across gaming, infrastructure, and construction platforms.
+\begin{itemize}
+    \item \textbf{Ballman (Tennis NFT Game):} Audited and fixed Node.js memory leaks, added Memcached and DynamoDB-backed game state handling, and introduced queued Exponential Backoff for blockchain and third-party API rate limits.
+    \item \textbf{RailsPro:} Reverse engineered undocumented railway-maintenance components, supported Kubernetes and Docker operations, fixed US/EU timezone handling, and optimized S3 and MySQL usage.
+    \item \textbf{JHC (Construction Management System):} Stabilized a critical release, implemented secure S3 Presigned URL document storage, optimized PostgreSQL relationships, and automated settlement and approval workflows with typed NestJS modules.
+\end{itemize}}
+
+\section{Education}
+\cventry{2011--2017}{Master Degree in Physics and Informatics}{Kamianets-Podilskyi National University}{Ukraine}{}{}
+
+\section{Languages}
+\cvitemwithcomment{English}{C1}{Advanced Professional Proficiency}
+\cvitemwithcomment{Spanish}{B2}{Upper Intermediate Proficiency}
+\cvitemwithcomment{Portuguese}{A2}{Elementary Proficiency}
+\cvitemwithcomment{Ukrainian}{Native}{Mother Tongue}
+
+\section{Interests}
+\cvlistitem{Solving complex logic puzzles, riddles, and pattern recognition.}
+\cvlistitem{Football and active sports.}
+\cvlistitem{Hiking and nature exploration.}
+\cvlistitem{Learning new languages and exploring different cultures.}
+
+\end{document}
