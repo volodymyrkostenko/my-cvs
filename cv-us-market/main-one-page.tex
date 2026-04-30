@@ -1,0 +1,63 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.4in]{geometry}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{enumitem}
+
+\setlist{noitemsep, topsep=1pt, parsep=0pt, partopsep=0pt, leftmargin=1.2em}
+\pagestyle{empty}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\newcommand{\heading}[1]{\vspace{0.25em}\textbf{\normalsize #1}\par\vspace{-0.45em}\rule{\textwidth}{0.4pt}\vspace{0.2em}}
+\newcommand{\subheading}[4]{{\textbf{#1}} | {#2} \hfill {#3--#4}}
+
+\begin{document}
+
+\begin{center}
+{\Large \textbf{Volodymyr Kostenko}} \\
+Remote, Open to US-Based Opportunities \\
+\textit{WhatsApp/Telegram}: +380~98~966~9615 | volodymyrpodilskyy@gmail.com
+\end{center}
+
+\heading{Professional Summary}
+Senior Backend Engineer with 7+ years of experience building high-load distributed systems for AI, e-commerce, analytics, and operational platforms. Strong in Node.js, TypeScript, microservices, PostgreSQL, Redis, and AWS/Kubernetes, with hands-on delivery across backend architecture, performance recovery, and production stabilization. Delivered measurable impact including latency reduction from 40s to 800ms, elimination of 100\% CPU bottlenecks, zero-downtime launch support, and stable readiness for 10,000+ concurrent connections.
+
+\heading{Technical Skills}
+\textbf{Backend \& APIs}: Node.js (NestJS, Express, Koa), TypeScript, JavaScript, PHP (Laravel), gRPC, REST, GraphQL, WebSockets \\
+\textbf{Cloud \& Data}: AWS (EKS, EC2, S3, DynamoDB), Kubernetes, Docker, PostgreSQL, MySQL, MongoDB, Redis, TimescaleDB, Memcached \\
+\textbf{Architecture \& Tools}: Microservices, Saga Pattern, event-driven systems, Bull, n8n, Strapi, React, Next.js, Angular, Python, Go, Firebase, CI/CD
+
+\heading{Professional Experience}
+
+\subheading{Senior Backend Developer (Contract)}{Global Partner Soft}{2019}{2026} \\
+Built and stabilized backend systems across AI, e-commerce, logistics, humanitarian, geospatial, and education products.
+\begin{itemize}
+\item Architected NestJS microservices with gRPC, Saga-based consistency, and asynchronous AI media pipelines on AWS EKS; enabled 100+ concurrent generation jobs without data loss.
+\item Built AWS EKS infrastructure and CI/CD foundations from scratch, containerizing services with Docker and setting up scalable deployment workflows for rapid product iteration.
+\item Led turnaround of a struggling e-commerce platform by cutting latency from 40s to 800ms, replacing brute-force algorithms, and introducing Redis caching to eliminate sustained 100\% CPU load.
+\item Designed high-load platforms using PostgreSQL, MongoDB, Redis, and TimescaleDB for geospatial analytics, queue orchestration, and multi-tenant workflows; supported 500+ simultaneous users and validated 10,000+ connection readiness through load testing.
+\item Built marketplace and operational systems with hybrid PostgreSQL/MongoDB storage, dynamic pricing, delivery logic, and Redis clustering; supported peaks of 2,000--5,000+ active users with zero-downtime launch execution.
+\item Built flexible operational backends for humanitarian aid distribution and document workflows, including rule-heavy queue logic, multilingual support, and export pipelines for large CSV and Excel datasets.
+\item Delivered multi-tenant data isolation, MongoDB-based diagnostics, real-time WebSocket notifications, and large-data export flows while maintaining stable production behavior across multiple products.
+\item Shipped additional systems for scheduling, document automation, training workflows, booking, messaging integrations, and calendar synchronization across Google and Microsoft services.
+\item Improved application performance in full-stack systems by fixing GraphQL N+1 bottlenecks, preventing repeated server crashes from image-cache memory leaks, and simplifying internal automation flows.
+\item Resolved critical Node.js memory leaks in a high-traffic gaming backend, added DynamoDB and Memcached-based state handling, and implemented Exponential Backoff for blockchain and third-party API limits.
+\end{itemize}
+
+\subheading{Senior Backend / Full-Stack Developer (Contract)}{Giraffe Software}{2022}{2026} \\
+Specialized in production stabilization, legacy recovery, and modernization across gaming, infrastructure, and construction platforms.
+\begin{itemize}
+\item Improved cloud efficiency and runtime stability by choosing cost-effective caching/storage patterns and hardening systems exposed to high write volume and third-party provider limits.
+\item Reverse-engineered undocumented legacy systems, fixed timezone issues affecting US/EU deployments, and supported Kubernetes, Docker, S3, and MySQL improvements for production stability.
+\item Stabilized a construction management release by implementing secure S3 Presigned URL workflows, improving PostgreSQL data modeling, and automating financial approval processes in typed NestJS modules.
+\end{itemize}
+
+\heading{Education \& Languages}
+Master Degree in Physics and Informatics, Kamianets-Podilskyi National University, Ukraine (2011--2017) \\
+English (C1) | Ukrainian (Native) | Spanish (B2) | Portuguese (A2)
+
+\end{document}
