@@ -1,0 +1,63 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{enumitem}
+
+\setlist{noitemsep, topsep=0pt, parsep=0pt, partopsep=0pt}
+\pagestyle{empty}
+
+\newcommand{\heading}[1]{\textbf{\large #1} \\ \rule{\textwidth}{0.5pt}}
+\newcommand{\subheading}[4]{{\textbf{#1}} | {#2} \hfill {#3--#4}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Volodymyr Kostenko}} \\
+Remote, Open to US-Based Opportunities \\
+\textit{WhatsApp/Telegram}: +380~98~966~9615 | volodymyrpodilskyy@gmail.com
+\end{center}
+
+\heading{Professional Summary}
+Senior Backend Engineer with 6+ years of experience designing and implementing high-load distributed systems for AI, e-commerce, fintech, and humanitarian platforms. Expertise in Node.js, TypeScript, microservices architecture, and cloud-native infrastructure. Proven track record: optimized critical platform reducing latency from 40s to 800ms, eliminated 100\% CPU bottlenecks, and shipped resilient services supporting 10,000+ concurrent connections on AWS and Kubernetes.
+
+\heading{Technical Skills}
+\begin{itemize}
+\item \textbf{Backend \& APIs}: Node.js (NestJS, Express, Koa), TypeScript, JavaScript, PHP (Laravel), gRPC, REST, GraphQL, WebSockets
+\item \textbf{Cloud \& Infrastructure}: AWS (EKS, EC2, S3, DynamoDB), Kubernetes, Docker, DigitalOcean, CI/CD
+\item \textbf{Databases \& Caching}: PostgreSQL, MySQL, MongoDB, Redis, DynamoDB, TimescaleDB, Memcached
+\item \textbf{Architecture Patterns}: Microservices, Saga Pattern, Event-driven processing, Queue-based workloads, High-load optimization
+\item \textbf{Tools \& Platforms}: Bull (Redis), n8n, Strapi, React, Angular, Next.js, Python, Go (Basics)
+\end{itemize}
+
+\heading{Professional Experience}
+
+\subheading{Senior Backend Developer}{Global Partner Soft}{2019}{Present} \\
+Built scalable backend systems and drove platform stabilization across AI, e-commerce, humanitarian, geospatial, and education verticals.
+\begin{itemize}
+\item \textbf{AI Media Platform}: Designed microservices architecture with gRPC and Saga pattern; built asynchronous media generation pipelines handling parallel requests on AWS EKS without data loss. Impact: enabled 100+ concurrent media generation jobs with zero data loss under high load.
+\item \textbf{E-Commerce Stabilization}: Audited and optimized critical bottlenecks, reducing page load from 40s to 800ms; replaced brute-force processing with efficient algorithms; integrated Redis caching for heavy queries. Impact: recovered platform from 100\% CPU utilization to stable production performance.
+\item \textbf{Energy Market Analytics}: Built geospatial analytics platform with TimescaleDB time-series storage, hybrid data modeling (PostgreSQL/MongoDB), and Redis caching; created custom load-testing tools. Impact: handled geo-indexed queries on 100K+ points with sub-second response times.
+\item \textbf{Humanitarian Aid Platform}: Designed modular queue system with multi-layered prioritization for aid distribution; optimized PostgreSQL schema and Redis processing for concurrent access by 500+ simultaneous users.
+\item \textbf{Multi-Tenant Humanitarian Hub}: Architected data isolation for independent organizations on shared platform; built MongoDB diagnostics, real-time WebSocket notifications, and backend localization. Impact: served 50+ organizations with strict data boundaries and zero cross-tenant incidents.
+\item \textbf{Food Delivery Platform}: Built marketplace backend from scratch with hybrid PostgreSQL/MongoDB storage, dynamic pricing, and delivery logistics; validated stability through AWS EC2 stress testing (10,000+ connections). Impact: zero downtime launch handling peak loads of 2,000--5,000+ concurrent active users.
+\item \textbf{Additional Platforms}: Delivered email tracking (pixels, webhooks, marketing funnel automation), consultant scheduling with calendar APIs, document lifecycle automation, pilot training system migration (PHP to Node.js), yacht booking backend, and platform stabilization across gaming and construction sectors.
+\end{itemize}
+
+\subheading{Senior Backend / Full-Stack Developer}{Giraffe Software}{2022}{Present} \\
+Specialized in production stabilization, legacy recovery, and modernization across gaming, infrastructure, and construction platforms.
+\begin{itemize}
+\item \textbf{NFT Gaming Backend}: Diagnosed and resolved critical Node.js memory leaks; added Memcached and DynamoDB game state management; implemented queued Exponential Backoff for blockchain and third-party API rate limits. Impact: recovered stability under high-frequency transactions.
+\item \textbf{Railway Maintenance System}: Reverse-engineered undocumented system components; supported Kubernetes operations; fixed timezone handling across US/EU deployments; optimized S3 and MySQL operations.
+\item \textbf{Construction Management System}: Stabilized critical release; implemented secure S3 Presigned URL document storage; optimized PostgreSQL relationship modeling; automated settlement and approval workflows via typed NestJS modules.
+\end{itemize}
+
+\heading{Education}
+Master Degree in Physics and Informatics, Kamianets-Podilskyi National University, Ukraine (2011--2017)
+
+\heading{Languages}
+English (C1 -- Advanced Professional Proficiency) | Ukrainian (Native) | Spanish (B2) | Portuguese (A2)
+
+\end{document}
